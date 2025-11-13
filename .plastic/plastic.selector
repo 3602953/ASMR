@@ -1,0 +1,4 @@
+repository "ASMR@tj_ciuweal@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
